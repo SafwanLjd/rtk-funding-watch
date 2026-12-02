@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.rtk.ee/toetused-taotlemine/taotlusvoorud/avatud-ja-suletud-taotlusvoorud",
-  "scraped_at": "2026-11-30T19:15:10.729977Z",
+  "scraped_at": "2026-12-02T02:33:04.045120Z",
   "generator": "rtk-funding-watch",
   "calls": [
     {
@@ -2494,19 +2494,19 @@
       ]
     },
     {
-      "id": "vaga-suure-labilaskevoimega-elektroonilise-side-juurdepaasuvorgu-rajamine-sf-441789",
-      "name": "Väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrgu rajamine",
+      "id": "vaga-suure-labilaskevoimega-elektroonilise-side-juurdepaasuvorgu-rajamine-sf",
+      "name": "Väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrgu rajamine (SF)",
       "status": "closed",
-      "application_period": "Taotluste vastuvõtt alates 09.02.2026 kuni 30.03.2026 kell 17.00",
-      "application_start": "2026-02-09",
-      "application_end": "2026-03-30",
+      "application_period": "alates 21.09.2026 kuni 23.11.2026 kell 17:00",
+      "application_start": "2026-09-21",
+      "application_end": "2026-11-23",
       "deadline_note": "",
-      "target_group": "Eesti Vabariigis registreeritud juriidiline isik",
-      "purpose": "Luua võimalus liituda väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrguga.",
+      "target_group": "Toetuse taotlejaks võib olla Eesti Vabariigis registreeritud juriidiline isik, mis vastab määruse § 14 nõuetele: taotleja põhi- või lisategevusala oli äriregistri andmetel taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel justiitsministri 28. detsembri 2005. a määruse nr 59 „Kohtule dokumentide esitamise kord” lisa 16 „Eesti majanduse tegevusalade klassifikaatori (EMTAK)” kohaselt elektroonilise side teenused fikseeritud või traadita sidevõrgus ja satelliitsideteenused, muud elektroonilise side teenused või elektri- ja sidevõrkude ehitus ; taotleja käive oli taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel vähemalt 500 000 eurot . Kui sellele nõudele taotleja ei vasta, siis võib ta alternatiivselt esitada krediidi- või finantseerimisasutuse kinnituse omafinantseeringu olemasolu kohta summas, mis katab toetuse taotleja taotlusvoorus esitatud taotluste omafinantseeringu kogusumma.",
+      "purpose": "Toetuse andmise tulemusena luuakse võimalus liituda väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrguga.",
       "field_domain": "Digiriik",
-      "funding_source": "",
-      "detail_url": "https://rtk.ee/vaga-suure-labilaskevoimega-elektroonilise-side-juurdepaasuvorgu-rajamine-SF",
-      "source_host": "rtk.ee",
+      "funding_source": "SF",
+      "detail_url": "https://www.rtk.ee/vaga-suure-labilaskevoimega-elektroonilise-side-juurdepaasuvorgu-rajamine-SF",
+      "source_host": "www.rtk.ee",
       "regulation_urls": [
         "https://www.riigiteataja.ee/akt/108012026001",
         "https://www.riigiteataja.ee/akt/117052022012",
@@ -2526,13 +2526,13 @@
         "https://pilv.rtk.ee/s/jTkc6bCxGB7brqM"
       ],
       "image_urls": [
-        "https://rtk.ee/sites/default/files/2026-01/Untitled%20design%20%283%29.jpg",
-        "https://rtk.ee/profiles/vp_distro/themes/vp_distro_theme/assets/static/images/otsinguplokk_vaikimisi_pilt.png"
+        "https://www.rtk.ee/sites/default/files/2026-01/Untitled%20design%20%283%29.jpg",
+        "https://www.rtk.ee/profiles/vp_distro/themes/vp_distro_theme/assets/static/images/otsinguplokk_vaikimisi_pilt.png"
       ],
       "sections": [
         {
           "heading": "Ülevaade",
-          "text": "SF 2021-2027 vahenditest rahastatud II taotlusvoor Lairiba V-II on avatud 21.09.2026 kuni 23.11.2026 kell 17:00.\nI taotlusvooru tulemused (09.07.2026)\ntoetatud projektid ja aadresside tabel\nMillisteks tegevusteks saab toetust taotleda?\nMeetme raames toetatakse abikõlblikus sihtpiirkonnas väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrkude rajamist.\nAbikõlbliku sihtpiirkonna kaardistas ja avaliku konsultatsiooni viis läbi TTJA.\nLoe lähemalt SIIT\nKes saavad toetust taotleda?\nToetuse taotlejaks võib olla Eesti Vabariigis registreeritud juriidiline isik, mis vastab määruse § 14 nõuetele:\ntaotleja põhi- või lisategevusala oli äriregistri andmetel taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel justiitsministri 28. detsembri 2005. a määruse nr 59 „Kohtule dokumentide esitamise kord” lisa 16 „Eesti majanduse tegevusalade klassifikaatori (EMTAK)” kohaselt elektroonilise side teenused fikseeritud või traadita sidevõrgus ja satelliitsideteenused, muud elektroonilise side teenused või elektri- ja sidevõrkude ehitus;\ntaotleja käive oli taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel vähemalt 500 000 eurot. Kui sellele nõudele taotleja ei vasta, siis võib ta alternatiivselt esitada krediidi- või finantseerimisasutuse kinnituse omafinantseeringu olemasolu kohta summas, mis katab toetuse taotleja taotlusvoorus esitatud taotluste omafinantseeringu kogusumma.\nKui palju toetust saab?\nToetuse maksimaalne osakaal on 70% projekti abikõlblikest kuludest.\nToetuse maksimaalne summa ühe aadressiobjekti kohta, millele luuakse toetuse abil juurdepääsuvõrguga liitumise võimalus, on 4500 eurot.\nTaotlusvooru Lairiba V-II eelarve on 15 479 786 eurot.\nKohaliku omavalitsuse üksuste vahelise eelarve jaotusega saab tutvuda käskkirja lisas 1\nVaata lisaks KOVide eelarved ja taotlusvoordude korraldus\nTaotluse sisestamine:\nE-toetuse keskkond\nVooruga seotud materjalid:\nMäärus Riigi Teatajas\nSeletuskiri\nKäskkirjad: II voor, I voor\nMeetme tutvustus (slaidid)\nI vooru aadresside kaart\nII vooru aadresside kaart\nKüsimusi taotlejatelt\nVooru korraldavad:\nToetusmeetme valdkond:\nDigiriik\nKontakt:\nX Tühista filtreering\nX Tühista filtreering\nNimetus | Ametinimetus | Üksus | Telefon | E-posti aadress\nAali Lilleorg | teenusekoordinaator | Elukestva õppe ja IT-arenduse talitus | 505 3172 | [email protected]\nViimati uuendatud 07.10.2026"
+          "text": "SF 2021-2027 vahenditest rahastatud II taotlusvoor Lairiba V-II oli avatud 21.09.2026 kuni 23.11.2026 kell 17:00.\nI taotlusvooru tulemused (09.07.2026)\ntoetatud projektid ja aadresside tabel\nMillisteks tegevusteks saab toetust taotleda?\nMeetme raames toetatakse abikõlblikus sihtpiirkonnas väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrkude rajamist.\nAbikõlbliku sihtpiirkonna kaardistas ja avaliku konsultatsiooni viis läbi TTJA.\nLoe lähemalt SIIT\nKes saavad toetust taotleda?\nToetuse taotlejaks võib olla Eesti Vabariigis registreeritud juriidiline isik, mis vastab määruse § 14 nõuetele:\ntaotleja põhi- või lisategevusala oli äriregistri andmetel taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel justiitsministri 28. detsembri 2005. a määruse nr 59 „Kohtule dokumentide esitamise kord” lisa 16 „Eesti majanduse tegevusalade klassifikaatori (EMTAK)” kohaselt elektroonilise side teenused fikseeritud või traadita sidevõrgus ja satelliitsideteenused, muud elektroonilise side teenused või elektri- ja sidevõrkude ehitus;\ntaotleja käive oli taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel vähemalt 500 000 eurot. Kui sellele nõudele taotleja ei vasta, siis võib ta alternatiivselt esitada krediidi- või finantseerimisasutuse kinnituse omafinantseeringu olemasolu kohta summas, mis katab toetuse taotleja taotlusvoorus esitatud taotluste omafinantseeringu kogusumma.\nKui palju toetust saab?\nToetuse maksimaalne osakaal on 70% projekti abikõlblikest kuludest.\nToetuse maksimaalne summa ühe aadressiobjekti kohta, millele luuakse toetuse abil juurdepääsuvõrguga liitumise võimalus, on 4500 eurot.\nTaotlusvooru Lairiba V-II eelarve on 15 479 786 eurot.\nKohaliku omavalitsuse üksuste vahelise eelarve jaotusega saab tutvuda käskkirja lisas 1\nVaata lisaks KOVide eelarved ja taotlusvoordude korraldus\nTaotluse sisestamine:\nE-toetuse keskkond\nVooruga seotud materjalid:\nMäärus Riigi Teatajas\nSeletuskiri\nKäskkirjad: II voor, I voor\nMeetme tutvustus (slaidid)\nI vooru aadresside kaart\nII vooru aadresside kaart\nKüsimusi taotlejatelt\nVooru korraldavad:\nToetusmeetme valdkond:\nDigiriik\nKontakt:\nX Tühista filtreering\nX Tühista filtreering\nNimetus | Ametinimetus | Üksus | Telefon | E-posti aadress\nAali Lilleorg | teenusekoordinaator | Elukestva õppe ja IT-arenduse talitus | 505 3172 | [email protected]\nViimati uuendatud 01.12.2026"
         },
         {
           "heading": "Millised kulud on abikõlblikud?",
@@ -3311,81 +3311,6 @@
         {
           "heading": "Kuidas toetus välja makstakse?",
           "text": "Toetus makstakse välja kindlasummaliste maksetena tulemuste saavutamisel. Projektis võis seada kuni kolm vahetulemust lisaks lõpptulemusele."
-        }
-      ]
-    },
-    {
-      "id": "vaga-suure-labilaskevoimega-elektroonilise-side-juurdepaasuvorgu-rajamine-sf-5f4bd3",
-      "name": "Väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrgu rajamine (SF)",
-      "status": "open",
-      "application_period": "alates 21.09.2026 kuni 23.11.2026 kell 17:00",
-      "application_start": "2026-09-21",
-      "application_end": "2026-11-23",
-      "deadline_note": "",
-      "target_group": "Toetuse taotlejaks võib olla Eesti Vabariigis registreeritud juriidiline isik, mis vastab määruse § 14 nõuetele: taotleja põhi- või lisategevusala oli äriregistri andmetel taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel justiitsministri 28. detsembri 2005. a määruse nr 59 „Kohtule dokumentide esitamise kord” lisa 16 „Eesti majanduse tegevusalade klassifikaatori (EMTAK)” kohaselt elektroonilise side teenused fikseeritud või traadita sidevõrgus ja satelliitsideteenused, muud elektroonilise side teenused või elektri- ja sidevõrkude ehitus ; taotleja käive oli taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel vähemalt 500 000 eurot . Kui sellele nõudele taotleja ei vasta, siis võib ta alternatiivselt esitada krediidi- või finantseerimisasutuse kinnituse omafinantseeringu olemasolu kohta summas, mis katab toetuse taotleja taotlusvoorus esitatud taotluste omafinantseeringu kogusumma.",
-      "purpose": "Toetuse andmise tulemusena luuakse võimalus liituda väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrguga.",
-      "field_domain": "Digiriik",
-      "funding_source": "SF",
-      "detail_url": "https://www.rtk.ee/vaga-suure-labilaskevoimega-elektroonilise-side-juurdepaasuvorgu-rajamine-SF",
-      "source_host": "www.rtk.ee",
-      "regulation_urls": [
-        "https://www.riigiteataja.ee/akt/108012026001",
-        "https://www.riigiteataja.ee/akt/117052022012",
-        "https://www.riigiteataja.ee/et/akt/106052022011?leiaKehtiv",
-        "https://www.riigiteataja.ee/akt/101122021005"
-      ],
-      "document_links": [
-        "https://pilv.rtk.ee/s/3xJkicHWYmTBScq",
-        "https://pilv.rtk.ee/s/EoSgprEkecdkPjE",
-        "https://pilv.rtk.ee/s/jSNcRnKomXZ2PdG",
-        "https://pilv.rtk.ee/s/kWn6zExKKqXH3wi",
-        "https://pilv.rtk.ee/s/tRw7pcdZqiiGfop",
-        "https://pilv.rtk.ee/s/GwRTJs6SxcjNmBb",
-        "https://pilv.rtk.ee/s/tf3DsrMPrpA3Yfc",
-        "https://pilv.rtk.ee/s/9ZN9xmGyZNrYTFn",
-        "https://pilv.rtk.ee/s/idW3mWYre4iexFc",
-        "https://pilv.rtk.ee/s/jTkc6bCxGB7brqM"
-      ],
-      "image_urls": [
-        "https://www.rtk.ee/sites/default/files/2026-01/Untitled%20design%20%283%29.jpg",
-        "https://www.rtk.ee/profiles/vp_distro/themes/vp_distro_theme/assets/static/images/otsinguplokk_vaikimisi_pilt.png"
-      ],
-      "sections": [
-        {
-          "heading": "Ülevaade",
-          "text": "SF 2021-2027 vahenditest rahastatud II taotlusvoor Lairiba V-II on avatud 21.09.2026 kuni 23.11.2026 kell 17:00.\nI taotlusvooru tulemused (09.07.2026)\ntoetatud projektid ja aadresside tabel\nMillisteks tegevusteks saab toetust taotleda?\nMeetme raames toetatakse abikõlblikus sihtpiirkonnas väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrkude rajamist.\nAbikõlbliku sihtpiirkonna kaardistas ja avaliku konsultatsiooni viis läbi TTJA.\nLoe lähemalt SIIT\nKes saavad toetust taotleda?\nToetuse taotlejaks võib olla Eesti Vabariigis registreeritud juriidiline isik, mis vastab määruse § 14 nõuetele:\ntaotleja põhi- või lisategevusala oli äriregistri andmetel taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel justiitsministri 28. detsembri 2005. a määruse nr 59 „Kohtule dokumentide esitamise kord” lisa 16 „Eesti majanduse tegevusalade klassifikaatori (EMTAK)” kohaselt elektroonilise side teenused fikseeritud või traadita sidevõrgus ja satelliitsideteenused, muud elektroonilise side teenused või elektri- ja sidevõrkude ehitus;\ntaotleja käive oli taotluse esitamise ajal äriregistris viimase kinnitatud majandusaasta aruande andmetel vähemalt 500 000 eurot. Kui sellele nõudele taotleja ei vasta, siis võib ta alternatiivselt esitada krediidi- või finantseerimisasutuse kinnituse omafinantseeringu olemasolu kohta summas, mis katab toetuse taotleja taotlusvoorus esitatud taotluste omafinantseeringu kogusumma.\nKui palju toetust saab?\nToetuse maksimaalne osakaal on 70% projekti abikõlblikest kuludest.\nToetuse maksimaalne summa ühe aadressiobjekti kohta, millele luuakse toetuse abil juurdepääsuvõrguga liitumise võimalus, on 4500 eurot.\nTaotlusvooru Lairiba V-II eelarve on 15 479 786 eurot.\nKohaliku omavalitsuse üksuste vahelise eelarve jaotusega saab tutvuda käskkirja lisas 1\nVaata lisaks KOVide eelarved ja taotlusvoordude korraldus\nTaotluse sisestamine:\nE-toetuse keskkond\nVooruga seotud materjalid:\nMäärus Riigi Teatajas\nSeletuskiri\nKäskkirjad: II voor, I voor\nMeetme tutvustus (slaidid)\nI vooru aadresside kaart\nII vooru aadresside kaart\nKüsimusi taotlejatelt\nVooru korraldavad:\nToetusmeetme valdkond:\nDigiriik\nKontakt:\nX Tühista filtreering\nX Tühista filtreering\nNimetus | Ametinimetus | Üksus | Telefon | E-posti aadress\nAali Lilleorg | teenusekoordinaator | Elukestva õppe ja IT-arenduse talitus | 505 3172 | [email protected]\nViimati uuendatud 07.10.2026"
-        },
-        {
-          "heading": "Millised kulud on abikõlblikud?",
-          "text": "Abikõlblikud kulud on toodud määruse § 9.\nAbikõlblikud on väga suure läbilaskevõimega elektroonilise side juurdepääsuvõrkude rajamiseks vajalikud kulud:\n1) juurdepääsuvõrgu projekteerimise kulud;\n2) juurdepääsuvõrgu ehitamise kulud koos selleks vajalike materjalide, omanikujärelevalve, võrguinfo dokumenteerimise ja registritesse ning andebaasidesse kandmisega seotud kuludega;\n3) juurdepääsuvõrgus teenuste osutamiseks vajalike aktiivseadmete ostmise ja paigaldamise kulud.\nAbikõlbmatud on järgmised kulud:\n1) käibemaks;\n2) rajatava juurdepääsuvõrgu valmimisjärgse haldamise kulud."
-        },
-        {
-          "heading": "Millised on ajaraamid?",
-          "text": "II taotlusvoor (Lairiba V-II) on avatud 21.09-23.11.2026 kell 17:00.\nProjekti algus ei või olla varasem kui taotluse esitamise aeg.\nProjekti abikõlblikkuse periood on kuni 24 kuud.\nProjekti abikõlblikkuse periood algab taotluse rahuldamise otsuse tegemisest või taotluse rahuldamise otsuses sätestatud kuupäevast ning lõppeb taotluse rahuldamise otsuses sätestatud kuupäeval.\nRakendusüksus võib mõjuval põhjusel pikendada projekti abikõlblikkuse perioodi kuni 12 kuu võrra, kui on ilmnenud toetuse saajast sõltumatud asjaolud, aga mitte kauemaks kui 31.12.2029.\nProjekti abikõlblikkuse periood lõpeb hiljemalt 31.12. 2029. a."
-        },
-        {
-          "heading": "Taotluste esitamise tähtaeg?",
-          "text": "Taotlusvoor avatakse 21.09.2026 ja on avatud kuni 23.11.2026 kell 17:00."
-        },
-        {
-          "heading": "Millised on toetuse taotlemise tingimused?",
-          "text": "Määruse § 14 on toodud nõuded taotlejale ja § 16 nõuded taotlusele.\nTaotluse esitab taotleja esindusõiguslik esindaja. Taotlusele tuleb lisada volikiri, kui taotluse allkirjastanud isik tegutseb volituse alusel.\nTaotleja peab taotlusele lisama järgmised dokumendid:\nnimekiri aadressiobjektidest, kuhu taotleja toetuse abil liitumisvõimaluse loob;\njuurdepääsuvõrgu tehnoloogilise lahenduse kirjeldus koos asjakohase tehnilise dokumentatsiooni ja kinnitusega, et see lahendus vastab käesoleva määruse §-s 12 sätestatud tehnilistele tingimustele;\nkliimakindluse tagamise hindamise tulemused Vabariigi Valitsuse 12. mai 2022. a määruse nr 55 „Perioodi 2021–2027 Euroopa Liidu ühtekuuluvus- ja siseturvalisuspoliitika fondide rakenduskavade vahendite andmise ja kasutamise üldised tingimused” lisa 3 B-osa punkti 3 kohaselt;\nÜhes taotlusvoorus saab taotleja esitada ühe kohaliku omavalitsuse üksuse territooriumil asuvate aadressiobjektide kohta ühe taotluse. See piirang kehtib ka taotlejatele, kes kuuluvad ühte kontserni või kes on üksteisega valitseva mõju kaudu seotud konkurentsiseaduse § 2 lõike 4 tähenduses."
-        },
-        {
-          "heading": "Kuidas taotlusi hinnatakse?",
-          "text": "Nõuetele vastavaks tunnistatud taotlused seatakse pingeritta järgmiste hindamiskriteeriumite alusel:\n1) ühele aadressiobjektile juurdepääsuvõrguga liitumise võimaluse loomiseks taotletava toetuse suurus;\n2) juurdepääsuvõrguga liitumise võimaluse saavate aadressiobjektide arv;\n3) juurdepääsuvõrguga liituvate aadressiobjektide arv.\nIga kohaliku omavalitsuse üksuse kohta moodustatakse pingerida, mille alusel rahuldatakse taotlused alates suurima punktide arvu saanud taotlusest kuni vastava kohaliku omavalitsuse üksuse kohta käesoleva kehtestatud eelarve ammendumiseni.\nÜhele aadressiobjektile juurdepääsuvõrguga liitumise võimaluse loomiseks antakse toetust ühele taotlejale. Kui juurdepääsuvõrguga liitumise võimaluse saavad aadressiobjektid eri taotlejate taotlustes kattuvad, rahuldatakse kattuva aadressiobjekti suhtes käesoleva paragrahvi lõikes 5 nimetatud pingereas eespool olev taotlus.\nKäesoleva paragrahvi lõikes 6 kirjeldatud juhul annab rakendusüksus pingereas tagapool oleva ning kattuvate aadressiobjektidega taotluse esitanud taotlejale võimaluse kümne tööpäeva jooksul taotlust muuta ja kattuvad aadressiobjektid taotlusest välja jätta ning soovi korral vähendada ka juurdepääsuvõrguga liituvate aadressiobjektide arvu. Kui taotleja taotlust muudab, korrigeerib rakendusüksus pingerida. Kui taotleja taotlust muuta ei soovi, teeb rakendusüksus taotluse rahuldamata jätmise otsuse ning taotlus langeb käesoleva paragrahvi lõikes 5 nimetatud pingereast välja.\nKui taotlused saavad võrdselt punkte, eelistatakse taotlust, mis loob juurdepääsuvõrguga liitumise võimaluse suurimale arvule aadressiobjektidele.\nHindamisest lähemalt saab lugeda määruse § 21."
-        },
-        {
-          "heading": "Kuidas peab projekti toetusest avalikkust teavitama?",
-          "text": "Toetuse saaja peab täitma teavitamisega seotud kohustusi Vabariigi Valitsuse 12. mai 2022. a määruse nr 54 „Perioodi 2021–2027 ühtekuuluvus- ja siseturvalisuspoliitika fondide vahendite andmisest avalikkuse teavitamine” § 2 lõike 2 kohaselt.\nTeavitusjuhendi ja tähistamise korraga saab lähemalt tutvuda SIIN."
-        },
-        {
-          "heading": "Millistes valdades saab toetust?",
-          "text": "Nimekiri kohalikest omavalitsustest, milles saab taotlusi esitada II voorus:\nHarju maakond | Jõelähtme vald\nLoksa linn\nLääne-Harju vald\nRae vald\nIda-Viru maakond | Alutaguse vald\nLüganuse vald\nJõgeva maakond | Jõgeva vald\nJärva maakond | Türi vald\nLääne maakond | Vormsi vald\nLääne-Viru maakond | Kadrina vald\nVäike-Maarja vald\nPõlva maakond | Põlva vald\nPärnu maakond | Häädemeeste vald\nSaarde vald\nRapla maakond | Kohila vald\nRapla vald\nSaare maakond | Saaremaa vald\nTartu maakond | Kastre vald\nLuunja vald\nNõo vald\nValga maakond | Otepää vald\nViljandi maakond | Põhja-Sakala vald\nVõru maakond | Antsla vald\nRõuge vald\nToetatavate valdade nimekiri on avaldatud käskkirja Lisas 1.\nVaata lisaks JDM ülevaadet KOVide eelarved ja taotlusvoordude korraldus"
-        },
-        {
-          "heading": "Varasemad voorud ja toetatud projektid:",
-          "text": "SF 2021-2027 I taotlusvoor Lairiba V-I oli avatud 09.02-30.03. 2026 kell 17:00.\nI vooru käskkirja leiab SIIT ning toetatud projektide ja aadresside nimekirja SIIT.\nRRF I taotlusvoor oli avatud 26.07.2022 - 26.09.2022 kuni kell 17.00.\nÕigusaktid, taotlemiseks vajalikud dokumendid ja rahastatud projektid leiab SIIT.\nRRF II taotlusvoor oli avatud 24.07.2023 kuni 11.09.2023 kella 17:00ni.\nÕigusaktid, taotlemiseks vajalikud dokumendid ja rahastatud projektid leiab SIIT.\nRRF toetusmeetme määruse tervikteksti leiab Riigi Teatajast SIIT.\nVt lisaks ka toetuse andmise ja kasutamise tingimusi ja korda meetmes Taaste- ja vastupidavuskava elluviimise korraldus ja toetuse andmise üldtingimused\nRahastatud projektide info RTK pilvekataloogis (voor V-I)"
         }
       ]
     },
