@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.rtk.ee/toetused-taotlemine/taotlusvoorud/avatud-ja-suletud-taotlusvoorud",
-  "scraped_at": "2026-12-09T21:01:23.165854Z",
+  "scraped_at": "2026-12-10T22:46:52.961894Z",
   "generator": "rtk-funding-watch",
   "calls": [
     {
@@ -3317,7 +3317,7 @@
     {
       "id": "sotsiaal-ja-tervisevaldkonna-vabauhenduste-toetamine-2026",
       "name": "Sotsiaal- ja tervisevaldkonna vabaühenduste toetamine 2026",
-      "status": "upcoming",
+      "status": "open",
       "application_period": "alates 11.12.2026 kuni 11.01.2027 kell 12.00",
       "application_start": "2026-12-11",
       "application_end": "2027-01-11",
