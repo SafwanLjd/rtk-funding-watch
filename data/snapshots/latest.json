@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.rtk.ee/toetused-taotlemine/taotlusvoorud/avatud-ja-suletud-taotlusvoorud",
-  "scraped_at": "2026-12-13T21:39:26.624242Z",
+  "scraped_at": "2026-12-15T01:46:27.891842Z",
   "generator": "rtk-funding-watch",
   "calls": [
     {
@@ -3390,7 +3390,7 @@
     {
       "id": "odede-pohioppe-praktika-juhendamise-toetamine-2",
       "name": "Õdede põhiõppe praktika juhendamise toetamine",
-      "status": "upcoming",
+      "status": "open",
       "application_period": "Alates 15.12.2026 kell 8:00 kuni taotlusvooru vabade vahendite lõppemiseni, kuid mitte hiljem kui 31.01.2027 kell 17.00.",
       "application_start": "2026-12-15",
       "application_end": "2027-01-31",
@@ -3424,7 +3424,7 @@
   ],
   "common_resources": [
     "https://pilv.rtk.ee/s/5fweYQ8SXmZiizY",
-    "https://pilv.rtk.ee/s/8aSQfM5F9ZC2Pji",
-    "https://pilv.rtk.ee/s/oc6PA7dTNfM8ESQ"
+    "https://pilv.rtk.ee/s/83j7kxfAMeLooMa",
+    "https://pilv.rtk.ee/s/8aSQfM5F9ZC2Pji"
   ]
 }
